@@ -1,0 +1,22 @@
+MACHINE LEARNING(ML)
+20-4-26
+
+ML is the subset of AI.
+focuses on machine
+
+ML OPERATIONS:
+classification
+Clustering
+Regression
+
+
+classification:
+
+KNN(K.nearest Neighbors)-algorithm in ML for classification 
+
+steps:-
+
+1.identifiers no.of neighbors
+2.calculate distance
+3.sort and select neighbors
+4.prediction based on voting/average

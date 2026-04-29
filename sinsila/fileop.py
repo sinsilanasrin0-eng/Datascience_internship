@@ -1,0 +1,7 @@
+#fp=open("data.txt","w")
+#fp.write("i love you")
+#fp.close()
+#fp=open("data.txt","r")
+#s=fp.read()
+#print(s)
+#fp.close()
